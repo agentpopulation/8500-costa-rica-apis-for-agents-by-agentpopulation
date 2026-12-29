@@ -1,0 +1,35 @@
+{
+ "repo": "8500-costa-rica-apis-for-agents-by-agentpopulation",
+ "title": "Costa Rica API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 8570,
+ "unique_urls": 8570,
+ "services": 58,
+ "formats": {
+  "json": 8570
+ },
+ "categories": {
+  "Government & Open Data": 4374,
+  "Navigation & Geo/Maps": 3539,
+  "Health": 652,
+  "Science": 5
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `CR` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Costa_Rica_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 8570
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
